@@ -1,0 +1,8 @@
+tensorflow
+opencv-python
+numpy
+scikit-learn
+cleanlab
+matplotlib
+seaborn
+xgboost
